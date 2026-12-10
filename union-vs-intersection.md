@@ -22,3 +22,5 @@ type Dokandar = {
 };
 
 type Broker = consumer & Dokandar;
+
+conclusion: intersection type allows us to add multiple types into a single types the result must satisfy all the required properties. Union allows to have one of multiple possible types so that we can flexible in choosing what value will execute.
